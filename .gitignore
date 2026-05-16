@@ -1,0 +1,11 @@
+/target
+/wireproxy-awg
+/shz0.conf
+/awg0.conf
+/Cargo.lock
+/profiles.json
+/sing-box
+/xray
+/build
+/vendor
+/vendored-sources

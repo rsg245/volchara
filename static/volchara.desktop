@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Volchara Desktop
+Exec=/usr/bin/volchara-desktop
+Icon=volchara.png
+Type=Application

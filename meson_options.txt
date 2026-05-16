@@ -1,0 +1,4 @@
+option('vendoring', type: 'boolean', value: false, description: 'Использовать cargo vendor (offline режим)')
+option('portable', type: 'boolean', value: false, description: 'Скачать доп. бинарник и упаковать всё вместе')
+option('gpg-sign', type: 'boolean', value: false, description: 'Подписать архив с помощью GPG')
+option('sha256', type: 'boolean', value: false, description: 'Сгенерировать SHA256SUMS для архива')
